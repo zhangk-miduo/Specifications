@@ -165,3 +165,19 @@ Implementation performed in this session:
 - When opening a new Cursor dialogue window, create a new Markdown record before or during the work.
 - Keep project rules updated if the documentation process changes.
 
+### 7. Consolidated R&D Specification Document
+
+The user requested a consolidated Markdown document named `软件研发规范.md` that summarizes all discussion results from the conversation.
+
+Implementation performed:
+
+- Added `软件研发规范.md` at the repository root.
+- Consolidated the earlier conclusions into a single general specification document.
+- The document covers:
+  - AI-era software R&D governance positioning
+  - Document system design using a general specification plus specialized standards
+  - Internet company, SaaS, and cloud product governance concerns
+  - AI-assisted development and AI application governance
+  - CMMI 3.0 reverse calibration
+  - Roles, processes, quality gates, security, stability, measurement, and continuous improvement
+
