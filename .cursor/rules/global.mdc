@@ -1,0 +1,25 @@
+---
+description: Project-wide working rules for documentation and conversation records
+alwaysApply: true
+---
+
+# Project Global Rules
+
+## Conversation Record Rule
+
+- For every new Cursor window or new independent dialogue session in this project, create a new Markdown document to record the conversation.
+- Store conversation records under `docs/conversations/`.
+- Use a clear timestamped filename, for example:
+  - `YYYY-MM-DD-HHMM-topic.md`
+  - Example: `2026-06-08-1604-ai-rd-governance-rules.md`
+- Each conversation record must include:
+  - Session date and context
+  - User requests in chronological order
+  - Assistant responses or decisions in chronological order
+  - Key conclusions after summarizing the conversation
+  - Follow-up actions, open questions, or rules created during the conversation
+- If the conversation updates project standards, rules, or governance content, record both:
+  - The original request
+  - The final agreed or implemented rule
+- Keep records concise but complete enough for a future agent or team member to understand the decision history.
+
